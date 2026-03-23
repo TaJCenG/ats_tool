@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATS Optimizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>ATS Resume Optimizer</h1>
+
+        <!-- Job Description Section -->
+        <div class="card">
+            <h2>Job Description</h2>
+            <textarea id="jd" rows="6" placeholder="Paste job description here..."></textarea>
+            <div class="actions">
+                <button id="analyzeJD">Analyze JD</button>
+                <span id="jdStatus" class="status"></span>
+            </div>
+            <div id="jdResult" class="result"></div>
+        </div>
+
+        <!-- Resume Section -->
+        <div class="card">
+            <h2>Resume</h2>
+            <textarea id="resume" rows="6" placeholder="Paste resume here..."></textarea>
+            <div class="actions">
+                <button id="parseResume">Parse Resume</button>
+                <span id="resumeStatus" class="status"></span>
+            </div>
+            <div id="resumeResult" class="result"></div>
+        </div>
+
+        <!-- Matching Section -->
+        <div class="card">
+            <h2>Match & Optimize</h2>
+            <div class="ids">
+                <label>Job ID: <input type="number" id="jobId" placeholder="Auto-filled" readonly></label>
+                <label>Candidate ID: <input type="number" id="candidateId" placeholder="Auto-filled" readonly></label>
+            </div>
+            <div class="actions">
+                <button id="matchBtn">Match</button>
+                <button id="optimizeBtn">Optimize & Score</button>
+                <span id="matchStatus" class="status"></span>
+            </div>
+            <div id="matchResult" class="result"></div>
+            <div id="optimizeResult" class="result"></div>
+            <div id="formattedResume" class="formatted-resume"></div>
+            <button id="downloadPDF" style="margin-top: 10px;">Download PDF</button>
+        </div>
+    </div>
+
+
+    <div class="card">
+    <h2>Job Description</h2>
+    <textarea id="jd" rows="6" placeholder="Paste job description here..."></textarea>
+    <div class="upload">
+        <label for="jdFile">Or upload file (PDF/DOCX):</label>
+        <input type="file" id="jdFile" accept=".pdf,.docx">
+        <button id="uploadJD">Upload & Analyze</button>
+    </div>
+    <div class="actions">
+        <button id="analyzeJD">Analyze Pasted JD</button>
+        <span id="jdStatus" class="status"></span>
+    </div>
+    <div id="jdResult" class="result"></div>
+</div>
+
+<div class="card">
+    <h2>Resume</h2>
+    <textarea id="resume" rows="6" placeholder="Paste resume here..."></textarea>
+    <div class="upload">
+        <label for="resumeFile">Or upload file (PDF/DOCX):</label>
+        <input type="file" id="resumeFile" accept=".pdf,.docx">
+        <button id="uploadResume">Upload & Parse</button>
+    </div>
+    <div class="actions">
+        <button id="parseResume">Parse Pasted Resume</button>
+        <span id="resumeStatus" class="status"></span>
+    </div>
+    <div id="resumeResult" class="result"></div>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
